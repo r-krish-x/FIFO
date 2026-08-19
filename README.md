@@ -1,5 +1,5 @@
 # Design
-```systemverilog
+``` systemverilog
 module fifo(
   input [7:0] d_in,
   input rd,wr,clk,rst,
@@ -70,7 +70,7 @@ end
 endmodule
 ```
 # Testbench
-```systemVerilog 
+``` systemVerilog 
 `include "uvm_macros.svh"
 import uvm_pkg::*;
 
